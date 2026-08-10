@@ -1,7 +1,5 @@
-# voice-assistant-chatbot
+# 🤖voice-assistant-chatbot
 A voice assistant chatbot built with HTML, CSS, JavaScript, PHP, and the Gemini API.
-
-# 🤖 Voice Assistant Chatbot
 
 ## ✨ Features
 - 🎤 Voice input using Speech Recognition
@@ -14,8 +12,10 @@ A voice assistant chatbot built with HTML, CSS, JavaScript, PHP, and the Gemini 
 ## 🛠️ Technologies
 HTML • CSS • JavaScript • PHP • Gemini API • Speech Recognition API • Speech Synthesis API • InfinityFree • GitHub
 
+
 ## ⚙️ How It Works
 The user speaks through the microphone, Speech Recognition converts the voice into text, JavaScript sends the request to the PHP backend, PHP communicates with Gemini, and the response is displayed and spoken back to the user. 🔊
+
 
 ## 🐛 Errors & Fixes
 
@@ -44,5 +44,20 @@ The project files were uploaded to InfinityFree and tested through the website d
 
 ## 🧪 Testing
 The final version was tested for voice recognition, backend communication, Gemini responses, text-to-speech, and deployment. 🚀
+
+
+## 🌐 Live Website
+
+[🚀 Open the Voice Assistant Chatbot](https://maaaaaaa.infinityfreeapp.com/)
+
+## 🖼️ Project Preview
+
+![Voice Assistant Chatbot](screenshot.png)
+
+## 🎥 Demo Video
+
+[▶️ Watch the Demo Video](https://drive.google.com/file/d/17qVhNnaHIe45figQQ8rc343GXMc_vDuT/view?usp=sharing)
+
+
 
 ⭐ Built with HTML, CSS, JavaScript, PHP & Gemini API
